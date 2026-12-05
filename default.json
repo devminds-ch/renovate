@@ -3,6 +3,7 @@
   "extends": [
     "config:best-practices",
     ":automergeMinor",
+    ":automergeDigest",
     ":preserveSemverRanges"
   ],
   "git-submodules": {
@@ -11,17 +12,23 @@
   "packageRules": [
     {
       "description": "Group GitHub Actions updates",
-      "matchManagers": ["github-actions"],
+      "matchManagers": [
+        "github-actions"
+      ],
       "groupName": "GitHub Actions"
     },
     {
       "description": "Group Python dependency updates",
-      "matchManagers": ["pep621"],
+      "matchManagers": [
+        "pep621"
+      ],
       "groupName": "Python"
     },
     {
       "description": "Group Cargo dependency updates",
-      "matchManagers": ["cargo"],
+      "matchManagers": [
+        "cargo"
+      ],
       "groupName": "Rust"
     }
   ]
